@@ -39,7 +39,7 @@ Skills: Java, C, C++, Python, JavaScript
 
 ## 📊 GitHub Stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=jlee991&show_icons=true)
 
 ## 📫 Get in Touch
 

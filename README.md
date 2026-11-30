@@ -25,7 +25,7 @@ Now after taking courses such as Data Structures and Machine Organization, I rea
 
 - 💼 LinkedIn: [linkedin.com/in/justin-lee46](https://linkedin.com/in/justin-lee46/)
 - 📧 Email: [justin.leee46@gmail.com](justin-leee46@gmail.com)
-- 🌐 Website: [yourwebsite.com](https://yourwebsite.com)
+- 🌐 Website: [jlee991.github.io](https://jlee991.github.io)
 
 ## 📌 Featured Projects
 
@@ -33,7 +33,6 @@ Now after taking courses such as Data Structures and Machine Organization, I rea
 | --- | --- |
 | [Project One](https://github.com/yourusername/project-one) | [What it does, in one line] |
 | [Project Two](https://github.com/yourusername/project-two) | [What it does, in one line] |
-| [Project Three](https://github.com/yourusername/project-three) | [What it does, in one line] |
 
 ## 📊 GitHub Stats
 

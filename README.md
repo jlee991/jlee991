@@ -20,16 +20,14 @@ Skills: Java, C, C++, Python, JavaScript
 
 ## 🚀 About Me
 
-- 🔭 I'm currently working on **[project or job]**
-- 🌱 I'm learning **[a skill or technology]**
-- 🤝 I'm open to collaborating on **[kinds of projects]**
-- ⚡ Fun fact: [something about you]
+- 🔭 I'm currently working on a game made un Unity
+- 🌱 I'm learning full stack development in my free time
+- ⚡ Fun fact: I learned Java as my first programming language!
 
 ## 🛠️ Tech Stack
 
-**Languages:** [e.g. Python, JavaScript, TypeScript]
-**Frameworks & Tools:** [e.g. React, Node.js, Docker, Git]
-**Other:** [e.g. PostgreSQL, AWS, Figma]
+**Languages:** Java, C/C++, Python, JavaScript, CSS, HTML, Swift
+**Frameworks & Tools:** React, Git
 
 ## 📌 Featured Projects
 
@@ -45,6 +43,6 @@ Skills: Java, C, C++, Python, JavaScript
 
 ## 📫 Get in Touch
 
-- 💼 LinkedIn: [linkedin.com/in/yourname](https://linkedin.com/in/yourname)
-- 📧 Email: [you@example.com](mailto:you@example.com)
+- 💼 LinkedIn: [linkedin.com/in/yourname](https://linkedin.com/in/justin-lee46/)
+- 📧 Email: [you@example.com](justin-leee46@gmai.com)
 - 🌐 Website: [yourwebsite.com](https://yourwebsite.com)

@@ -44,5 +44,5 @@ Skills: Java, C, C++, Python, JavaScript
 ## 📫 Get in Touch
 
 - 💼 LinkedIn: [linkedin.com/in/justin-lee46](https://linkedin.com/in/justin-lee46/)
-- 📧 Email: [justin.leee46@gmail.com](justin-leee46@gmai.com)
+- 📧 Email: [justin.leee46@gmail.com](justin-leee46@gmail.com)
 - 🌐 Website: [yourwebsite.com](https://yourwebsite.com)

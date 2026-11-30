@@ -18,13 +18,13 @@ Now after taking courses such as Data Structures and Machine Organization, I rea
 
 Skills: Java, C, C++, Python, JavaScript
 
-## 🚀 About Me
+## 📫 Get in Touch
 
-- 🔭 I'm currently working on a game made un Unity
-- 🌱 I'm learning full stack development in my free time
-- ⚡ Fun fact: I learned Java as my first programming language!
+- 💼 LinkedIn: [linkedin.com/in/justin-lee46](https://linkedin.com/in/justin-lee46/)
+- 📧 Email: [justin.leee46@gmail.com](justin-leee46@gmail.com)
+- 🌐 Website: [yourwebsite.com](https://yourwebsite.com)
 
-## 🛠️ Tech Stack
+## 🛠️ Skills:
 
 **Languages:** Java, C/C++, Python, JavaScript, CSS, HTML, Swift
 **Frameworks & Tools:** React, Git
@@ -40,9 +40,3 @@ Skills: Java, C, C++, Python, JavaScript
 ## 📊 GitHub Stats
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=jlee991&show_icons=true)
-
-## 📫 Get in Touch
-
-- 💼 LinkedIn: [linkedin.com/in/justin-lee46](https://linkedin.com/in/justin-lee46/)
-- 📧 Email: [justin.leee46@gmail.com](justin-leee46@gmail.com)
-- 🌐 Website: [yourwebsite.com](https://yourwebsite.com)

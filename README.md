@@ -15,19 +15,16 @@ The course was hard and I struggled a lot to understand Java compared to the res
 Now after taking courses such as Data Structures and Machine Organization, I realize that my current knowledge is actually just the tip of the iceberg. I want to keep learning as much as I can, and currently I am learning web development through languages such as JavaScript, HTML, CSS, and frameworks such as React and Node.JS
 
 
+## 🛠️ Skills:
 
-Skills: Java, C, C++, Python, JavaScript
+**Languages:** Java, C/C++, Python, JavaScript, CSS, HTML, Swift
+**Frameworks & Tools:** React, Git
 
 ## 📫 Get in Touch
 
 - 💼 LinkedIn: [linkedin.com/in/justin-lee46](https://linkedin.com/in/justin-lee46/)
 - 📧 Email: [justin.leee46@gmail.com](justin-leee46@gmail.com)
 - 🌐 Website: [yourwebsite.com](https://yourwebsite.com)
-
-## 🛠️ Skills:
-
-**Languages:** Java, C/C++, Python, JavaScript, CSS, HTML, Swift
-**Frameworks & Tools:** React, Git
 
 ## 📌 Featured Projects
 

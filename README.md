@@ -31,7 +31,7 @@ Now after taking courses such as Data Structures and Machine Organization, I rea
 
 | Project | Description |
 | --- | --- |
-| [Project One](https://github.com/yourusername/project-one) | [What it does, in one line] |
+| [Flappy Bird clone](https://github.com/jlee991/Flappy-Bird-Tutorial) | [What it does, in one line] |
 | [Project Two](https://github.com/yourusername/project-two) | [What it does, in one line] |
 
 ## 📊 GitHub Stats

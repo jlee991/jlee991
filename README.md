@@ -21,7 +21,7 @@ Now after taking courses such as Data Structures and Machine Organization, I rea
 
 **Frameworks & Tools:** React, Git
 
-## 📫 Get in Touch
+## 📫 Get in Touch with Me!
 
 - 💼 LinkedIn: [linkedin.com/in/justin-lee46](https://linkedin.com/in/justin-lee46/)
 - 📧 Email: [justin.leee46@gmail.com](justin-leee46@gmail.com)

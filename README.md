@@ -18,6 +18,7 @@ Now after taking courses such as Data Structures and Machine Organization, I rea
 ## 🛠️ Skills:
 
 **Languages:** Java, C/C++, Python, JavaScript, CSS, HTML, Swift
+
 **Frameworks & Tools:** React, Git
 
 ## 📫 Get in Touch

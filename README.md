@@ -32,7 +32,7 @@ Now after taking courses such as Data Structures and Machine Organization, I rea
 | Project | Description |
 | --- | --- |
 | [Flappy Bird clone](https://github.com/jlee991/Flappy-Bird-Tutorial) | A super simple clone of flappy bird that I created based on a tutorial made by @GMTK on youtube. As a complete beginner to both Unity and C#, it was immensely helpful in helping me learn the basics of game development. |
-| [Project Two](https://github.com/jlee991/jlee991.github.io) | This is my attempt at creating my own website from scratch based on research into web development in my free time. I had zero exposure to web dev before this, so it was both fun and challenging to see how much I could learn by myself using the internet. It is still a WIP so it may look rough at the current moment. |
+| [My personal website](https://github.com/jlee991/jlee991.github.io) | This is my attempt at creating my own website from scratch based on research into web development in my free time. I had zero exposure to web dev before this, so it was both fun and challenging to see how much I could learn by myself using the internet. It is still a WIP so it may look rough at the current moment. |
 
 ## 📊 GitHub Stats
 

@@ -31,7 +31,7 @@ Now after taking courses such as Data Structures and Machine Organization, I rea
 
 | Project | Description |
 | --- | --- |
-| [Flappy Bird clone](https://github.com/jlee991/Flappy-Bird-Tutorial) | [What it does, in one line] |
+| [Flappy Bird clone](https://github.com/jlee991/Flappy-Bird-Tutorial) | A super simple clone of flappy bird that I created based on a tutorial made by @GMTK on youtube. As a complete beginner to both Unity and C#, it was immensely helpful in helping me learn the basics of game development |
 | [Project Two](https://github.com/yourusername/project-two) | [What it does, in one line] |
 
 ## 📊 GitHub Stats
